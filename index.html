@@ -7,51 +7,89 @@
     <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="./images/favicon-16x16.png">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Details about EFS">
+    <meta name="description" content="EFS: A File System for the World Computer">
     <link rel="stylesheet" href="index.css">
 </head>
 
 <body>
-    <header>
-      <img src="./images/efs-logo-transparent.png" alt="EFS logo">
-      <h1>The Ethereum File System</h1>
-    </header>
-  
+    <div class="terminal-container">
+        <header>
+            <div class="logo-container">
+                <img src="./images/efs-logo-transparent.png" alt="EFS logo" class="glitch-logo">
+            </div>
+            <h1>The Ethereum File System</h1>
+            <p class="subtitle">Organizing information on the World Computer</p>
+        </header>
 
-    <main>
-        <h2>Project overview</h2>
-        <p>The Ethereum File System organizes user's information on topics and enables simple access to that on-chain data.</p>
-        <p>EFS is a credibly neutral public good providing an uncensorable shared file system powered by immutable smart contracts that are deployable to any Ethereum Virtual Machine (EVM) chain. The data is stored as <a href="https://attest.org/">Ethereum Attestation Service</a> attestations for easy interopability and extensibility.</p>
-        <p>Users can easily view EFS data via an immutable html/js/css progressive web app File Browser hosted on <a href="https://en.wikipedia.org/wiki/InterPlanetary_File_System">IPFS</a> (and easily accessible via <a href="https://ens.domains/">ENS</a> at https://browse.evmfs.eth[.limo]). This web app and on-chain data is easily directly linked to from places like reddit, farcaster, and others with easy chain switching to accomodate the hundreds of L2/L3/etc networks we are all sharing. Applications can access the data through the EAS smart contracts, The Graph, locally hosted nodes, etc.</p>
-        <h2>EFS's core features include:</h2>
-        <dl>
-            <dt>Topics</dt>
-            <dd>
-                A common place where users can attach relevant data about things, events, ideas, file hashes, etc. These are well known strings that can be used as a schelling point for easily discovering information about something.
-            </dd>
-            <dt>Editions</dt>
-            <dd>
-                Provides the censorship resistence of EFS by allowing each user to provide their own version of the data for a topic.
-            </dd>
-            <dt>Hierarchical structure</dt>
-            <dd>
-                Topics maintain a hierarchical structure similar to directories and subdirectories which provide for easier discoverability of data.
-            </dd>
-            <dt>Tag based content</dt>
-            <dd>
-                Topics and data can relevant tags attached to make searching and complex data visualizations easier.
-            </dd>
-        </dl>
-        <p id="overview-video"><a href="https://www.youtube.com/watch?v=vMV1_Rt-GqE">Watch the EFS Overview video on YouTube</a></p>
-    </main>
+        <main>
+            <section class="intro">
+                <p>The "World Computer" isn't just a meme. It is the most powerful machine we are building together: a
+                    shared, immutable substrate. But every computer needs an operating system, and every operating
+                    system needs a file system.</p>
+                <p><strong>Enter the Ethereum File System (EFS).</strong></p>
+                <p>An open source public good for organizing and using onchain data. It fills the missing primitive: a
+                    shared namespace the whole world can extend.</p>
+            </section>
 
-    <footer>
-        <ul>
-            <li><a href="https://discord.gg/Erp3ZYDQBh" target="_blank"><img src="./images/discord-logo.png" alt="Discord"></a></li>
-            <li><a href="https://twitter.com/efs_project" target="_blank"><img src="./images/twitter-logo.png" alt="Twitter"></a></li>
-            <li><a href="https://github.com/efs-project" target="_blank"><img src="./images/github-logo.png" alt="GitHub"></a></li>
-        </ul>
-    </footer>
+            <section class="core-concepts">
+                <h2>> CORE_CONCEPTS</h2>
+                <div class="concept">
+                    <h3>01. TOPICS (ANCHORS)</h3>
+                    <p>Think of a Topic as a shared folder in the cloud. It is a Schelling Point namespace for a
+                        specific idea. Navigate
+                        to <code>/memes/</code> to see the internet's collection of image macros. A common place where
+                        users can attach relevant data about things, events, file hashes, and more.</p>
+                </div>
+                <div class="concept">
+                    <h3>02. EDITIONS (WEB OF TRUST)</h3>
+                    <p>On the legacy web, you see what the server admin wants you to see. In EFS, you see data from
+                        those you trust. An Edition is a view of a Topic from the perspective of a specific address.</p>
+                    <ul class="terminal-list">
+                        <li><code>/pets/bestpet.jpg@vitalik.eth</code> -> Adorable Cat</li>
+                        <li><code>/pets/bestpet.jpg@jamescarnley.eth</code> -> Loyal Dog</li>
+                    </ul>
+                    <p>Instead of one canonical feed, every Topic has infinite user-curated Editions.</p>
+                </div>
+            </section>
+
+            <section class="philosophy">
+                <h2>> PHILOSOPHY: RECLAIMING THE COMMONS</h2>
+                <p>We believe in the cypherpunk dream: a world where users are sovereign, data is uncensorable, and the
+                    commons belongs to everyone. EFS creates a namespace that everyone shares but nobody owns.</p>
+                <p>EFS is an attempt to extend the best
+                    parts of the web directly into the blockchain, aligned
+                    with the values of the <a href="https://trustlessmanifesto.com/">Trustless Manifesto</a>.</p>
+            </section>
+
+            <section class="use-cases">
+                <h2>> USE_CASES</h2>
+                <ul>
+                    <li><strong>Credibly Neutral App Store:</strong> No gatekeepers. Your list shows apps attested by
+                        your web of trust.</li>
+                    <li><strong>Web3 MySpace:</strong> A dedicated space for expression. Configure your own background,
+                        music, and vibes for others to see.</li>
+                    <li><strong>Universal Media Library:</strong> Crowd-sourced lists of text, images, and videos.</li>
+                    <li><strong>Decentralized Internet Archive:</strong> Preserving the commons forever.</li>
+                </ul>
+            </section>
+
+            <section class="action">
+                <p id="overview-video"><a href="https://www.youtube.com/watch?v=vMV1_Rt-GqE" class="bracket-link">WATCH
+                        VIDEO OVERVIEW</a></p>
+                <p><a href="https://paragraph.com/@efs" class="bracket-link">READ INTRO BLOG POST</a></p>
+            </section>
+        </main>
+
+        <footer>
+            <div class="social-links">
+                <a href="https://discord.gg/Erp3ZYDQBh" target="_blank">[DISCORD]</a>
+                <a href="https://twitter.com/efs_project" target="_blank">[TWITTER]</a>
+                <a href="https://github.com/efs-project" target="_blank">[GITHUB]</a>
+                <a href="https://paragraph.com/@efs" target="_blank">[BLOG]</a>
+            </div>
+            <p class="copyright">Use the code. Build the commons.</p>
+        </footer>
+    </div>
 </body>
 
 </html>
