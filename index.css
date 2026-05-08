@@ -136,37 +136,34 @@ code {
     font-size: 0.9em;
 }
 
-/* Comparison Table */
-.comparison-table {
+/* Hero CTA */
+.hero-cta {
     display: flex;
-    flex-direction: column;
+    justify-content: center;
+    margin: 2.5rem 0 4rem;
+}
+
+.primary-cta {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    font-size: 1.15rem;
+    letter-spacing: 2px;
+    color: var(--matrix-green);
     border: 1px solid var(--matrix-green);
-    margin-top: 2rem;
+    background: rgba(0, 59, 0, 0.25);
+    text-decoration: none;
+    text-shadow: 0 0 8px rgba(0, 255, 65, 0.4);
+    box-shadow: 0 0 18px rgba(0, 255, 65, 0.15), inset 0 0 12px rgba(0, 255, 65, 0.08);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.row {
-    display: flex;
-    border-bottom: 1px solid var(--dark-green);
-}
-
-.row:last-child {
-    border-bottom: none;
-}
-
-.row.header {
-    background-color: var(--matrix-green);
+.primary-cta:hover {
+    background: var(--matrix-green);
     color: var(--black);
-    font-weight: bold;
-}
-
-.col {
-    flex: 1;
-    padding: 1rem;
-    border-right: 1px solid var(--dark-green);
-}
-
-.col:last-child {
-    border-right: none;
+    text-shadow: none;
+    border-color: var(--matrix-green);
+    box-shadow: 0 0 28px rgba(0, 255, 65, 0.55);
+    transform: scale(1.03);
 }
 
 /* Action Section */
