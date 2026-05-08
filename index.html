@@ -4,10 +4,33 @@
 <head>
     <title>Ethereum File System (EFS)</title>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="EFS is an open source public good for organizing onchain data &mdash; a shared, extensible namespace for the Ethereum World Computer.">
+    <meta name="theme-color" content="#0D0208">
+    <link rel="canonical" href="https://efs.eth.limo/">
+
     <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="./images/favicon-16x16.png">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="EFS: A File System for the World Computer">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ethereum File System">
+    <meta property="og:url" content="https://efs.eth.limo/">
+    <meta property="og:title" content="The Ethereum File System (EFS)">
+    <meta property="og:description"
+        content="An open source public good for organizing onchain data &mdash; a shared, extensible namespace for the Ethereum World Computer.">
+    <meta property="og:image" content="https://efs.eth.limo/images/efs-logo-transparent.png">
+    <meta property="og:image:alt" content="EFS &mdash; Ethereum File System logo">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@efs_project">
+    <meta name="twitter:title" content="The Ethereum File System (EFS)">
+    <meta name="twitter:description"
+        content="An open source public good for organizing onchain data &mdash; a shared, extensible namespace for the Ethereum World Computer.">
+    <meta name="twitter:image" content="https://efs.eth.limo/images/efs-logo-transparent.png">
+
     <link rel="stylesheet" href="index.css">
 </head>
 
@@ -31,6 +54,11 @@
                     shared namespace the whole world can extend.</p>
             </section>
 
+            <section class="hero-cta">
+                <a href="https://app.efs.eth.limo" class="primary-cta" target="_blank" rel="noopener">[ TRY THE
+                    DEVNET ]</a>
+            </section>
+
             <section class="core-concepts">
                 <h2>> CORE_CONCEPTS</h2>
                 <div class="concept">
@@ -41,14 +69,17 @@
                         users can attach relevant data about things, events, file hashes, and more.</p>
                 </div>
                 <div class="concept">
-                    <h3>02. EDITIONS (WEB OF TRUST)</h3>
+                    <h3>02. LENSES (WEB OF TRUST)</h3>
                     <p>On the legacy web, you see what the server admin wants you to see. In EFS, you see data from
-                        those you trust. An Edition is a view of a Topic from the perspective of a specific address.</p>
+                        those you trust. A Lens is a trusted attester whose attestations contribute to your view of a
+                        Topic. Your Lenses are the ordered list of trusted sources EFS uses to resolve the namespace.
+                    </p>
                     <ul class="terminal-list">
                         <li><code>/pets/bestpet.jpg@vitalik.eth</code> -> Adorable Cat</li>
                         <li><code>/pets/bestpet.jpg@jamescarnley.eth</code> -> Loyal Dog</li>
                     </ul>
-                    <p>Instead of one canonical feed, every Topic has infinite user-curated Editions.</p>
+                    <p>Instead of one canonical feed, every Topic resolves through whatever Lenses you choose &mdash;
+                        first-attester-wins for files, cascading overrides for properties and configs.</p>
                 </div>
             </section>
 
